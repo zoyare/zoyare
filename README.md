@@ -36,10 +36,10 @@
 <div align="center">
 
 <a href="https://github.com/zoyare/dsh-chinese">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zoyare&repo=dsh-chinese&theme=tokyonight&hide_border=true" alt="dsh-chinese — DeepSeek Harness 全中文版插件" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zoyare&repo=dsh-chinese&theme=tokyonight&hide_border=true&v=2" alt="dsh-chinese — DeepSeek Harness 全中文版插件" />
 </a>
 <a href="https://github.com/zoyare/food-locator">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zoyare&repo=food-locator&theme=tokyonight&hide_border=true" alt="food-locator — 美食定位 Web 应用" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zoyare&repo=food-locator&theme=tokyonight&hide_border=true&v=2" alt="food-locator — 美食定位 Web 应用" />
 </a>
 
 </div>
