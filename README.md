@@ -115,7 +115,7 @@
 ## 🧊 贡献图
 
 <p align="center">
-  <a href="https://www.hellopengu.bond"><img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" /></a>
+  <a href="https://www.hellopengu.bond"><img width="100%" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" /></a>
 </p>
 
 <p align="center">
