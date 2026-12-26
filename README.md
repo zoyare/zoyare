@@ -72,23 +72,29 @@
 
 ## 🚀 精选项目
 
-<p align="center">
-  <a href="https://github.com/zoyare/hello-penguin">
-    <img width="72%" src="https://github-readme-stats.vercel.app/api/pin/?username=zoyare&repo=hello-penguin&theme=default&hide_border=true&bg_color=EDF4F8&title_color=DF3A35&text_color=1D3A52&icon_color=DF3A35" alt="hello-penguin — zoyare 的个人网站" />
-  </a>
-</p>
-
-<p align="center">
-  <b><a href="https://www.hellopengu.bond">Hello, Penguin</a></b> — 可爱企鹅风个人网站，兼顾实习展示与学习记录。<br />
-  Next.js + Supabase + Vercel，开源免费路线；访客只读，主人用 PIN 管理。
-</p>
+<table>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://www.hellopengu.bond">
+        <img src="https://www.hellopengu.bond/icon-512.png" width="120" alt="Pengu" />
+      </a>
+    </td>
+    <td width="72%" valign="middle">
+      <h3>🐧 <a href="https://www.hellopengu.bond">Hello, Penguin</a></h3>
+      <p>可爱企鹅风个人网站，兼顾实习展示与学习记录：可拖动的宠物企鹅 Pengu、学习打卡与金币、学习日志、项目展示、知识库小助手。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-1D3A52?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+      <p>🌐 <a href="https://www.hellopengu.bond">hellopengu.bond</a>　·　💻 <a href="https://github.com/zoyare/hello-penguin">zoyare/hello-penguin</a></p>
+      <p>开源免费路线；访客只读，主人用 PIN 管理。</p>
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub 数据
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=zoyare&show_icons=true&hide_border=true&bg_color=EDF4F8&title_color=DF3A35&text_color=1D3A52&icon_color=DF3A35" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zoyare&layout=compact&hide_border=true&langs_count=8&bg_color=EDF4F8&title_color=DF3A35&text_color=1D3A52" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img width="72%" src="https://streak-stats.demolab.com?user=zoyare&hide_border=true&background=EDF4F8&ring=DF3A35&fire=DF3A35&currStreakLabel=DF3A35&sideLabels=1D3A52&currStreakNum=1D3A52&sideNums=1D3A52&dates=7A8A9A" alt="GitHub Streak" />
@@ -105,10 +111,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zoyare/zoyare/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/zoyare/zoyare/output/github-snake.svg" alt="GitHub contribution snake animation" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://www.hellopengu.bond/icon-512.png" width="88" alt="Pengu" />
 </p>
 
 <p align="center">
