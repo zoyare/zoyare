@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3f1f8"/>
+      <stop offset="1" stop-color="#b9dcee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="150" fill="url(#ice)"/>
+  <path d="M0 42 C200 84 420 8 660 44 C900 80 1060 20 1200 48 L1200 0 L0 0 Z" fill="#ffffff" opacity=".9"/>
+  <g fill="#ffffff">
+    <circle cx="140" cy="86" r="3.2"/><circle cx="330" cy="66" r="2.6"/><circle cx="880" cy="72" r="3.2"/>
+    <circle cx="1050" cy="96" r="2.6"/><circle cx="720" cy="104" r="2.6"/>
+  </g>
+  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#223140">Hello, Penguin</text>
+  <text x="600" y="124" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#5f7183">hellopengu.bond · Python + AI</text>
+  <path d="M540 104 q60 14 120 0" fill="none" stroke="#df3a35" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -70,6 +70,10 @@
 
 > 🐾 **企鹅守则：** 先完成每天的学习任务打卡，才能领金币和食物喂 Pengu；漏打卡，它会生气。💢
 
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
 ## 🚀 精选项目
 
 <table>
@@ -94,10 +98,18 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
 ## 📊 GitHub 数据
 
 <p align="center">
   <img width="72%" src="https://streak-stats.demolab.com?user=zoyare&hide_border=true&background=EDF4F8&ring=DF3A35&fire=DF3A35&currStreakLabel=DF3A35&sideLabels=1D3A52&currStreakNum=1D3A52&sideNums=1D3A52&dates=7A8A9A" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
 ## 🧊 贡献图
@@ -116,4 +128,8 @@
 <p align="center">
   <b>🐧 谢谢你来看小企鹅！</b><br />
   来 <a href="https://www.hellopengu.bond">hellopengu.bond</a> 和 Pengu 打个招呼吧，或者写信到 <a href="mailto:zoyaire@gmail.com">zoyaire@gmail.com</a>。
+</p>
+
+<p align="center">
+  <a href="https://www.hellopengu.bond"><img src="./assets/footer.svg" width="100%" alt="Hello, Penguin — hellopengu.bond" /></a>
 </p>
