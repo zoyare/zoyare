@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-penguin.svg",
+  "backgroundColor": "#edf3f6",
+  "foregroundColor": "#223140",
+  "strongColor": "#1d3a52",
+  "weakColor": "#7a8a9a",
+  "radarColor": "#df3a35",
+  "growingAnimation": true,
+  "contribColors": [
+    "#e3f1f8",
+    "#b9dcee",
+    "#7fb3d5",
+    "#3d6a85",
+    "#df3a35"
+  ]
+}
