@@ -23,9 +23,9 @@
 
 <p align="center">
   <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/%E9%A6%96%E9%A1%B5-EDF4F8?style=flat-square&logoColor=1D3A52" alt="首页" /></a>
-  <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE-EDF4F8?style=flat-square" alt="项目" /></a>
-  <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97-EDF4F8?style=flat-square" alt="学习日志" /></a>
-  <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/%E5%85%B3%E4%BA%8E%E6%88%91-EDF4F8?style=flat-square" alt="关于我" /></a>
+  <a href="https://www.hellopengu.bond/#/projects"><img src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE-EDF4F8?style=flat-square" alt="项目" /></a>
+  <a href="https://www.hellopengu.bond/#/log"><img src="https://img.shields.io/badge/%E5%AD%A6%E4%B9%A0%E6%97%A5%E5%BF%97-EDF4F8?style=flat-square" alt="学习日志" /></a>
+  <a href="https://www.hellopengu.bond/#/about"><img src="https://img.shields.io/badge/%E5%85%B3%E4%BA%8E%E6%88%91-EDF4F8?style=flat-square" alt="关于我" /></a>
 </p>
 
 <table>
