@@ -96,6 +96,24 @@
       <p>开源免费路线；访客只读，主人用 PIN 管理。</p>
     </td>
   </tr>
+  <tr>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/zoyare/MultipleMuse"><img src="https://raw.githubusercontent.com/zoyare/MultipleMuse/main/docs/images/01-dashboard-light.png" width="220" alt="MultipleMuse 仪表盘真实截图（示例数据）" /></a>
+    </td>
+    <td width="72%" valign="middle">
+      <h3>🪟 <a href="https://github.com/zoyare/MultipleMuse">MultipleMuse</a></h3>
+      <p>Windows 桌面 Muse 多账号管理工具：单窗口左侧账号栏切换，每账号独立 WebView2 profile 登录隔离，默认继承系统代理/TUN，侧边栏显示周额度，聊天附件下载落盘，支持 GitHub Skill 导入与 MCP 配置管理。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+      </p>
+      <p>⬇️ <a href="https://github.com/zoyare/MultipleMuse/releases/tag/v0.12.2">下载 v0.12.2 安装包</a>　·　💻 <a href="https://github.com/zoyare/MultipleMuse">zoyare/MultipleMuse</a></p>
+      <p>MIT 开源；账号由用户自行添加登录，不预置任何账号。</p>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
