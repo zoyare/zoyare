@@ -76,45 +76,12 @@
 
 ## 🚀 精选项目
 
-<table>
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <a href="https://www.hellopengu.bond">
-        <a href="https://www.hellopengu.bond"><img src="https://www.hellopengu.bond/icon-512.png" width="120" alt="Pengu" /></a>
-      </a>
-    </td>
-    <td width="72%" valign="middle">
-      <h3>🐧 <a href="https://www.hellopengu.bond">Hello, Penguin</a></h3>
-      <p>可爱企鹅风个人网站，兼顾实习展示与学习记录：可拖动的宠物企鹅 Pengu、学习打卡与金币、学习日志、项目展示、知识库小助手。</p>
-      <p>
-        <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/Next.js-1D3A52?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
-        <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /></a>
-        <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /></a>
-        <a href="https://www.hellopengu.bond"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-      </p>
-      <p>🌐 <a href="https://www.hellopengu.bond">hellopengu.bond</a>　·　💻 <a href="https://github.com/zoyare/hello-penguin">zoyare/hello-penguin</a></p>
-      <p>开源免费路线；访客只读，主人用 PIN 管理。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <a href="https://github.com/zoyare/MultipleMuse"><img src="https://raw.githubusercontent.com/zoyare/MultipleMuse/main/docs/images/01-dashboard-light.png" width="220" alt="MultipleMuse 仪表盘真实截图（示例数据）" /></a>
-    </td>
-    <td width="72%" valign="middle">
-      <h3>🪟 <a href="https://github.com/zoyare/MultipleMuse">MultipleMuse</a></h3>
-      <p>Windows 桌面 Muse 多账号管理工具：单窗口左侧账号栏切换，每账号独立 WebView2 profile 登录隔离，默认继承系统代理/TUN，侧边栏显示周额度，聊天附件下载落盘，支持 GitHub Skill 导入与 MCP 配置管理。</p>
-      <p>
-        <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-      </p>
-      <p>⬇️ <a href="https://github.com/zoyare/MultipleMuse/releases/tag/v0.12.2">下载 v0.12.2 安装包</a>　·　💻 <a href="https://github.com/zoyare/MultipleMuse">zoyare/MultipleMuse</a></p>
-      <p>MIT 开源；账号由用户自行添加登录，不预置任何账号。</p>
-    </td>
-  </tr>
-</table>
+| 🐧 [Hello, Penguin](https://www.hellopengu.bond) | 🪟 [MultipleMuse](https://github.com/zoyare/MultipleMuse) |
+| :---: | :---: |
+| <a href="https://www.hellopengu.bond"><img src="https://www.hellopengu.bond/og.png" width="420" alt="Hello, Penguin 站点截图" /></a> | <a href="https://github.com/zoyare/MultipleMuse"><img src="https://raw.githubusercontent.com/zoyare/MultipleMuse/main/docs/images/01-dashboard-light.png" width="420" alt="MultipleMuse 仪表盘真实截图（示例数据）" /></a> |
+| 可爱企鹅风个人网站，兼顾实习展示与学习记录：可拖动的宠物企鹅 Pengu、学习打卡与金币、学习日志、项目展示、知识库小助手。访客只读，主人用 PIN 管理。 | Windows 桌面 Muse 多账号管理工具：单窗口左侧账号栏切换，每账号独立 WebView2 profile 登录隔离，默认继承系统代理/TUN，侧边栏显示周额度，聊天附件下载落盘，支持 GitHub Skill 导入与 MCP 配置管理。 |
+| <img src="https://img.shields.io/badge/Next.js-1D3A52?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /> | <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" /> <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" /> <img src="https://img.shields.io/badge/MIT-green?style=flat-square" alt="MIT" /> |
+| 🌐 [Live Demo · hellopengu.bond](https://www.hellopengu.bond) · 💻 [zoyare/hello-penguin](https://github.com/zoyare/hello-penguin) | ⬇️ [下载 v0.12.2 安装包](https://github.com/zoyare/MultipleMuse/releases/tag/v0.12.2) · 💻 [zoyare/MultipleMuse](https://github.com/zoyare/MultipleMuse) |
 
 <p align="center">
   <a href="https://www.hellopengu.bond"><img src="./assets/divider.svg" width="100%" alt="Hello, Penguin" /></a>
